@@ -74,7 +74,7 @@ GitHub Actions가 하루 한 번 RSS를 읽어 **병합**한다 (덮어쓰기 �
 ## 단계별 계획
 - [x] **1단계 — 뼈대**: Astro + Tailwind 초기화, 공통 레이아웃(헤더 메뉴 3개, 푸터), 빈 페이지 3개
 - [x] **2단계 — 내 글**: Content Collection 설정, 카드 컴포넌트, 목록·상세 페이지, 샘플 글 2개
-- [ ] **3단계 — 배포**: GitHub 푸시 → Vercel 연결, 배포 URL 확인
+- [x] **3단계 — 배포**: GitHub 푸시 → Vercel 연결, 배포 URL 확인
 - [x] **4단계 — 외부 글**: RSS 수집 스크립트(`scripts/fetch-feeds.ts`, `npm run fetch-feeds`), 홈·목록에 외부 글 섹션, 출처 표시, 새 탭 열기
 - [ ] **5단계 — 자동화**: GitHub Actions 크론(하루 1회) → 변경 시 커밋 → 자동 재배포
 - [ ] **6단계 — 활동 페이지**: activities.yaml 타임라인
