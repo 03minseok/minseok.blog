@@ -9,7 +9,7 @@ interface Props {
 }
 
 const SITE_NAME = 'minseok';
-const { title, description = '그때그때의 생각과 느낀 점을 사진 한 장으로 남기는 블로그' } = Astro.props;
+const { title, description = `${SITE_NAME}의 블로그` } = Astro.props;
 const pageTitle = title ? `${title} | ${SITE_NAME}` : SITE_NAME;
 ---
 
