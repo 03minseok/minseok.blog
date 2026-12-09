@@ -1,10 +1,33 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import { getPosts } from '../lib/posts';
+
+const RECENT_COUNT = 6;
+const posts = await getPosts();
+const recent = posts.slice(0, RECENT_COUNT);
 ---
 
 <BaseLayout>
   <section>
     <h2 class="text-sm font-semibold text-neutral-400">최근 글</h2>
-    <p class="mt-4 text-sm text-neutral-400">아직 글이 없어요.</p>
+    {
+      recent.length > 0 ? (
+        <div class="mt-6 grid grid-cols-1 gap-x-5 gap-y-10 sm:grid-cols-2">
+          {recent.map((post) => (
+            <PostCard post={post} />
+          ))}
+        </div>
+      ) : (
+        <p class="mt-4 text-sm text-neutral-400">아직 글이 없어요.</p>
+      )
+    }
+    {
+      posts.length > RECENT_COUNT && (
+        <a href="/posts" class="mt-10 inline-block text-sm text-neutral-500 hover:text-neutral-900">
+          전체 글 보기 →
+        </a>
+      )
+    }
   </section>
 </BaseLayout>

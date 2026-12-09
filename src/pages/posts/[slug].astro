@@ -1,0 +1,68 @@
+---
+import { Image } from 'astro:assets';
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { formatDate, getPosts, isoDate, type Post } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+interface Props {
+  post: Post;
+}
+
+const { post } = Astro.props;
+const { title, date, image, imageAlt, caption, place } = post.data;
+const { Content } = await render(post);
+const hasBody = Boolean(post.body?.trim());
+---
+
+<BaseLayout title={title} description={caption ?? title}>
+  <article>
+    <Image
+      src={image}
+      alt={imageAlt ?? title}
+      widths={[640, 960, 1280]}
+      sizes="(min-width: 672px) 632px, calc(100vw - 40px)"
+      priority
+      class="h-auto w-full rounded-lg bg-neutral-100"
+    />
+
+    <header class="mt-6">
+      <h1 class="text-2xl font-bold leading-snug tracking-tight">{title}</h1>
+      <p class="mt-2 text-sm text-neutral-400">
+        <time datetime={isoDate(date)}>{formatDate(date)}</time>
+        {place && <span> · {place}</span>}
+      </p>
+    </header>
+
+    {caption && <p class="mt-6 text-base leading-relaxed text-neutral-700">{caption}</p>}
+
+    {
+      hasBody && (
+        <div class="post-body mt-6 text-base leading-relaxed text-neutral-700">
+          <Content />
+        </div>
+      )
+    }
+  </article>
+
+  <a href="/posts" class="mt-12 inline-block text-sm text-neutral-500 hover:text-neutral-900">← 작성글</a>
+</BaseLayout>
+
+<style>
+  /* 마크다운 본문 최소 스타일 (Typography 플러그인 없이) */
+  .post-body :global(p + p) {
+    margin-top: 1em;
+  }
+  .post-body :global(a) {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .post-body :global(img) {
+    margin-block: 1.5em;
+    border-radius: 0.5rem;
+  }
+</style>
