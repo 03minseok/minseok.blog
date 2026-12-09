@@ -1,0 +1,47 @@
+---
+interface Props {
+  siteName: string;
+}
+
+const { siteName } = Astro.props;
+
+const menus = [
+  { href: '/', label: '홈' },
+  { href: '/posts', label: '작성글' },
+  { href: '/about', label: '활동' },
+];
+
+// 끝 슬래시를 제거해서 비교 (/posts/ → /posts)
+const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
+const isActive = (href: string) =>
+  href === '/' ? path === '/' : path === href || path.startsWith(`${href}/`);
+---
+
+<header class="border-b border-neutral-100">
+  <div class="mx-auto flex h-14 w-full max-w-2xl items-center justify-between px-5">
+    <a href="/" class="text-base font-semibold tracking-tight">{siteName}</a>
+    <nav aria-label="주요 메뉴">
+      <ul class="flex items-center gap-5 text-sm">
+        {
+          menus.map(({ href, label }) => {
+            const active = isActive(href);
+            return (
+              <li>
+                <a
+                  href={href}
+                  aria-current={active ? 'page' : undefined}
+                  class:list={[
+                    'py-2 transition-colors',
+                    active ? 'font-semibold text-neutral-900' : 'text-neutral-400 hover:text-neutral-700',
+                  ]}
+                >
+                  {label}
+                </a>
+              </li>
+            );
+          })
+        }
+      </ul>
+    </nav>
+  </div>
+</header>
