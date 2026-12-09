@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
-import ExternalPostList from '../../components/ExternalPostList.astro';
+import ExternalPostBrowser from '../../components/ExternalPostBrowser.astro';
 import { getPosts } from '../../lib/posts';
 import { getExternalPosts } from '../../lib/external';
 
@@ -58,7 +58,7 @@ const filters = [
     <h2 data-heading class="mb-4 text-sm font-semibold text-neutral-400">외부</h2>
     {
       external.length > 0 ? (
-        <ExternalPostList posts={external} />
+        <ExternalPostBrowser posts={external} />
       ) : (
         <p class="text-sm text-neutral-400">아직 외부 글이 없어요.</p>
       )
@@ -103,7 +103,12 @@ const filters = [
   links.forEach((a) =>
     a.addEventListener('click', (e) => {
       e.preventDefault();
-      history.replaceState(null, '', a.href);
+      // 검색어·페이지(q, page)는 유지하고 filter만 바꾼다
+      const url = new URL(location.href);
+      const key = a.dataset.filter;
+      if (!key || key === 'all') url.searchParams.delete('filter');
+      else url.searchParams.set('filter', key);
+      history.replaceState(null, '', url);
       apply(current());
     }),
   );

@@ -16,13 +16,18 @@ function splitLastWord(title: string): [string, string] {
 }
 ---
 
-<ul class="divide-y divide-neutral-100 border-y border-neutral-100">
+<!--
+  구분선은 li마다 border-t + ul의 border-b 로 그린다.
+  (divide-y는 검색·페이지네이션으로 li를 숨기면 마지막 줄 선이 두 겹이 된다)
+  data-search: ExternalPostBrowser의 검색용 (제목 + 출처, 소문자)
+-->
+<ul class="border-b border-neutral-100">
   {
     posts.map((post) => {
       const date = new Date(post.publishedAt);
       const [head, lastWord] = splitLastWord(post.title);
       return (
-        <li>
+        <li class="border-t border-neutral-100" data-search={`${post.title} ${post.source}`.toLowerCase()}>
           <a
             href={post.url}
             target="_blank"

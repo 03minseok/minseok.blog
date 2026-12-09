@@ -1,0 +1,144 @@
+---
+/**
+ * 외부 글 목록 + 제목 검색 + 페이지네이션 (10개씩)
+ *
+ * 정적 사이트라 전체 목록을 HTML에 모두 넣고, 브라우저에서 보여줄 줄만 고른다.
+ * - URL에 상태를 남긴다: ?q=검색어&page=2 (다른 파라미터는 건드리지 않음)
+ * - JS가 없으면 검색창·페이지 버튼은 숨겨진 채로 전체 목록이 보인다
+ */
+import ExternalPostList from './ExternalPostList.astro';
+import type { ExternalPost } from '../lib/external';
+
+interface Props {
+  posts: ExternalPost[];
+}
+
+const { posts } = Astro.props;
+---
+
+<div data-external-browser class="scroll-mt-6">
+  <div data-js-only hidden class="mb-4">
+    <label for="external-search" class="sr-only">외부 글 검색</label>
+    <input
+      id="external-search"
+      type="search"
+      placeholder="제목으로 검색"
+      autocomplete="off"
+      enterkeyhint="search"
+      class="w-full rounded-lg border border-neutral-200 px-3 py-2 text-base placeholder:text-neutral-400 focus:border-neutral-500 focus:outline-none"
+    />
+    <p data-status hidden aria-live="polite" class="mt-2 text-xs text-neutral-400"></p>
+  </div>
+
+  <ExternalPostList posts={posts} />
+  <p data-empty hidden class="py-12 text-center text-sm text-neutral-400">검색 결과가 없어요.</p>
+
+  <nav data-pager hidden aria-label="외부 글 페이지" class="mt-6 flex items-center justify-center gap-1 text-sm"></nav>
+</div>
+
+<script>
+  const PER_PAGE = 10;
+  const BUTTON_CLASS =
+    'h-9 min-w-9 rounded-md px-2 tabular-nums text-neutral-500 transition-colors hover:bg-neutral-100 aria-[current=page]:bg-neutral-900 aria-[current=page]:text-white disabled:text-neutral-300 disabled:hover:bg-transparent';
+
+  const root = document.querySelector<HTMLElement>('[data-external-browser]');
+  if (root) {
+    const input = root.querySelector<HTMLInputElement>('#external-search')!;
+    const status = root.querySelector<HTMLElement>('[data-status]')!;
+    const list = root.querySelector<HTMLUListElement>('ul')!;
+    const items = [...list.querySelectorAll<HTMLLIElement>('li[data-search]')];
+    const empty = root.querySelector<HTMLElement>('[data-empty]')!;
+    const pager = root.querySelector<HTMLElement>('[data-pager]')!;
+
+    root.querySelectorAll<HTMLElement>('[data-js-only]').forEach((el) => (el.hidden = false));
+
+    const params = new URLSearchParams(location.search);
+    let query = params.get('q') ?? '';
+    let page = Math.max(1, Math.floor(Number(params.get('page'))) || 1);
+    input.value = query;
+
+    /** 1 … 4 5 6 … 20 처럼 처음·끝·현재 주변만 보여준다 */
+    function pageWindow(current: number, total: number): (number | '…')[] {
+      const pages = [...new Set([1, current - 1, current, current + 1, total])]
+        .filter((p) => p >= 1 && p <= total)
+        .sort((a, b) => a - b);
+      const out: (number | '…')[] = [];
+      pages.forEach((p, i) => {
+        if (i > 0 && p - pages[i - 1] > 1) out.push('…');
+        out.push(p);
+      });
+      return out;
+    }
+
+    function button(label: string, target: number, opts: { current?: boolean; disabled?: boolean; aria?: string }) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = BUTTON_CLASS;
+      b.textContent = label;
+      b.disabled = Boolean(opts.disabled);
+      if (opts.current) b.setAttribute('aria-current', 'page');
+      if (opts.aria) b.setAttribute('aria-label', opts.aria);
+      b.addEventListener('click', () => {
+        page = target;
+        render();
+        if (root!.getBoundingClientRect().top < 0) root!.scrollIntoView({ block: 'start' });
+      });
+      return b;
+    }
+
+    function renderPager(total: number) {
+      pager.replaceChildren();
+      pager.hidden = total <= 1;
+      if (total <= 1) return;
+      pager.append(button('‹', page - 1, { disabled: page === 1, aria: '이전 페이지' }));
+      for (const p of pageWindow(page, total)) {
+        if (p === '…') {
+          const s = document.createElement('span');
+          s.className = 'px-1 text-neutral-300';
+          s.textContent = '…';
+          s.setAttribute('aria-hidden', 'true');
+          pager.append(s);
+        } else {
+          pager.append(button(String(p), p, { current: p === page, aria: `${p}페이지` }));
+        }
+      }
+      pager.append(button('›', page + 1, { disabled: page === total, aria: '다음 페이지' }));
+    }
+
+    function syncUrl() {
+      const url = new URL(location.href);
+      if (query.trim()) url.searchParams.set('q', query.trim());
+      else url.searchParams.delete('q');
+      if (page > 1) url.searchParams.set('page', String(page));
+      else url.searchParams.delete('page');
+      history.replaceState(null, '', url);
+    }
+
+    function render() {
+      const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const matched = items.filter((li) => terms.every((t) => li.dataset.search!.includes(t)));
+      const totalPages = Math.max(1, Math.ceil(matched.length / PER_PAGE));
+      page = Math.min(Math.max(1, page), totalPages);
+
+      const start = (page - 1) * PER_PAGE;
+      const visible = new Set(matched.slice(start, start + PER_PAGE));
+      items.forEach((li) => (li.hidden = !visible.has(li)));
+
+      list.hidden = matched.length === 0;
+      empty.hidden = matched.length > 0;
+      status.hidden = terms.length === 0;
+      status.textContent = terms.length ? `${matched.length}개 찾음` : '';
+
+      renderPager(totalPages);
+      syncUrl();
+    }
+
+    input.addEventListener('input', () => {
+      query = input.value;
+      page = 1;
+      render();
+    });
+
+    render();
+  }
+</script>
