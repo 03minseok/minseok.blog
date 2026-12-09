@@ -32,7 +32,7 @@ const { posts } = Astro.props;
               />
             </div>
             <div class="min-w-0 flex-1">
-              <h3 class="font-semibold leading-snug group-hover:underline group-hover:underline-offset-2">{title}</h3>
+              <h2 class="font-semibold leading-snug group-hover:underline group-hover:underline-offset-2">{title}</h2>
               {caption && <p class="mt-1 line-clamp-1 text-sm text-neutral-500">{caption}</p>}
               <time datetime={isoDate(date)} class="mt-1.5 block text-xs tabular-nums text-neutral-400">
                 {formatDate(date)}
