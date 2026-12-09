@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostList from '../components/PostList.astro';
 import ExternalPostList from '../components/ExternalPostList.astro';
+import SectionHeader from '../components/SectionHeader.astro';
 import { getPosts } from '../lib/posts';
 import { getExternalPosts } from '../lib/external';
 
@@ -9,44 +10,26 @@ const RECENT_COUNT = 6;
 const EXTERNAL_COUNT = 5;
 
 const posts = await getPosts();
-const recent = posts.slice(0, RECENT_COUNT);
 const external = getExternalPosts();
-const recentExternal = external.slice(0, EXTERNAL_COUNT);
 ---
 
 <BaseLayout>
   <section>
-    <h2 class="text-sm font-semibold text-neutral-400">최근 글</h2>
+    <SectionHeader title="최근 글" moreHref="/posts?filter=mine" />
     {
-      recent.length > 0 ? (
-        <div class="mt-4">
-          <PostList posts={recent} />
-        </div>
+      posts.length > 0 ? (
+        <PostList posts={posts.slice(0, RECENT_COUNT)} />
       ) : (
-        <p class="mt-4 text-sm text-neutral-400">아직 글이 없어요.</p>
-      )
-    }
-    {
-      posts.length > RECENT_COUNT && (
-        <a href="/posts?filter=mine" class="mt-6 inline-block text-sm text-neutral-500 hover:text-neutral-900">
-          전체 글 보기 →
-        </a>
+        <p class="text-sm text-neutral-400">아직 글이 없어요.</p>
       )
     }
   </section>
 
   {
-    recentExternal.length > 0 && (
+    external.length > 0 && (
       <section class="mt-16">
-        <h2 class="text-sm font-semibold text-neutral-400">외부 글</h2>
-        <div class="mt-4">
-          <ExternalPostList posts={recentExternal} />
-        </div>
-        {external.length > EXTERNAL_COUNT && (
-          <a href="/posts?filter=external" class="mt-6 inline-block text-sm text-neutral-500 hover:text-neutral-900">
-            외부 글 더 보기 →
-          </a>
-        )}
+        <SectionHeader title="외부 글" moreHref="/posts?filter=external" />
+        <ExternalPostList posts={external.slice(0, EXTERNAL_COUNT)} />
       </section>
     )
   }
