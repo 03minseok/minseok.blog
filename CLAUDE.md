@@ -13,7 +13,7 @@
 - `npm run dev` — 로컬 개발 서버 (http://localhost:4321)
 - `npm run build` — 프로덕션 빌드. 작업을 끝냈다고 말하기 전에 반드시 실행해서 통과 확인
 - `npm run preview` — 빌드 결과 미리보기
-- `npx tsx scripts/fetch-feeds.ts` — 외부 글 RSS 수집
+- `npm run fetch-feeds` — 외부 글 RSS 수집 (Node 22.18+가 .ts를 바로 실행, tsx 불필요)
 
 ## 구조
 ```
