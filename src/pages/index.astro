@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PostCard from '../components/PostCard.astro';
+import PostList from '../components/PostList.astro';
 import ExternalPostList from '../components/ExternalPostList.astro';
 import { getPosts } from '../lib/posts';
 import { getExternalPosts } from '../lib/external';
@@ -19,10 +19,8 @@ const recentExternal = external.slice(0, EXTERNAL_COUNT);
     <h2 class="text-sm font-semibold text-neutral-400">최근 글</h2>
     {
       recent.length > 0 ? (
-        <div class="mt-6 grid grid-cols-1 gap-x-5 gap-y-10 sm:grid-cols-2">
-          {recent.map((post) => (
-            <PostCard post={post} />
-          ))}
+        <div class="mt-4">
+          <PostList posts={recent} />
         </div>
       ) : (
         <p class="mt-4 text-sm text-neutral-400">아직 글이 없어요.</p>
@@ -30,7 +28,7 @@ const recentExternal = external.slice(0, EXTERNAL_COUNT);
     }
     {
       posts.length > RECENT_COUNT && (
-        <a href="/posts?filter=mine" class="mt-10 inline-block text-sm text-neutral-500 hover:text-neutral-900">
+        <a href="/posts?filter=mine" class="mt-6 inline-block text-sm text-neutral-500 hover:text-neutral-900">
           전체 글 보기 →
         </a>
       )

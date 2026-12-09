@@ -23,7 +23,7 @@ src/
   content/posts/<slug>/    # 글 하나 = 폴더 하나 (index.md + 사진)
   content/activities.yaml  # 활동 타임라인
   data/external-posts.json # RSS로 모은 외부 글 (스크립트가 관리, 손으로 수정 X)
-  components/              # PostCard, ExternalPostCard, Header 등
+  components/              # PostList, ExternalPostList, Header 등
   layouts/BaseLayout.astro
   pages/                   # index, posts/index, posts/[slug], about
 scripts/fetch-feeds.ts     # RSS 수집·병합

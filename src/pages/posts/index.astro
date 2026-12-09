@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PostCard from '../../components/PostCard.astro';
-import ExternalPostBrowser from '../../components/ExternalPostBrowser.astro';
+import PostList from '../../components/PostList.astro';
+import ExternalPostList from '../../components/ExternalPostList.astro';
 import { getPosts } from '../../lib/posts';
 import { getExternalPosts } from '../../lib/external';
 
@@ -39,37 +39,44 @@ const filters = [
     </ul>
   </nav>
 
-  <section data-section="mine" class="mt-10">
-    <h2 data-heading class="mb-6 text-sm font-semibold text-neutral-400">이 블로그</h2>
-    {
-      posts.length > 0 ? (
-        <div class="grid grid-cols-1 gap-x-5 gap-y-10 sm:grid-cols-2">
-          {posts.map((post) => (
-            <PostCard post={post} />
-          ))}
-        </div>
-      ) : (
-        <p class="text-sm text-neutral-400">아직 글이 없어요.</p>
-      )
-    }
+  <!-- 검색: 보이는 탭의 글(이 블로그 / 외부)을 함께 거른다. JS가 없으면 숨김 -->
+  <div data-js-only hidden class="mt-5">
+    <label for="post-search" class="sr-only">글 검색</label>
+    <input
+      id="post-search"
+      type="search"
+      placeholder="검색"
+      autocomplete="off"
+      enterkeyhint="search"
+      class="w-full rounded-lg border border-neutral-200 px-3 py-2 text-base placeholder:text-neutral-400 focus:border-neutral-500 focus:outline-none"
+    />
+    <p data-status hidden aria-live="polite" class="mt-2 text-xs text-neutral-400"></p>
+  </div>
+
+  <section data-section="mine" class="mt-10 scroll-mt-6">
+    <h2 data-heading class="mb-4 text-sm font-semibold text-neutral-400">이 블로그</h2>
+    {posts.length > 0 ? <PostList posts={posts} /> : <p class="text-sm text-neutral-400">아직 글이 없어요.</p>}
+    <p data-empty hidden class="py-10 text-center text-sm text-neutral-400">검색 결과가 없어요.</p>
   </section>
 
-  <section data-section="external" class="mt-16">
+  <section data-section="external" data-per-page="10" class="mt-16 scroll-mt-6">
     <h2 data-heading class="mb-4 text-sm font-semibold text-neutral-400">외부</h2>
     {
       external.length > 0 ? (
-        <ExternalPostBrowser posts={external} />
+        <ExternalPostList posts={external} />
       ) : (
         <p class="text-sm text-neutral-400">아직 외부 글이 없어요.</p>
       )
     }
+    <p data-empty hidden class="py-10 text-center text-sm text-neutral-400">검색 결과가 없어요.</p>
+    <nav data-pager hidden aria-label="외부 글 페이지" class="mt-6 flex items-center justify-center gap-1 text-sm"></nav>
   </section>
 </BaseLayout>
 
 <style>
   /* 하나만 볼 때는 섹션 제목과 위 여백을 숨긴다 */
   section.filtered-only {
-    margin-top: 2rem;
+    margin-top: 1.5rem;
   }
   section.filtered-only [data-heading] {
     display: none;
@@ -77,41 +84,169 @@ const filters = [
 </style>
 
 <script>
+  /**
+   * 작성글 페이지 상태: 탭(filter) · 검색어(q) · 외부 글 페이지(page)
+   * 정적 사이트라 모든 글이 HTML에 들어 있고, 여기서는 보여줄 줄만 고른다.
+   * 상태는 URL(?filter=&q=&page=)에 남겨 공유·새로고침해도 유지된다.
+   */
   type Filter = 'all' | 'mine' | 'external';
   const FILTERS: Filter[] = ['all', 'mine', 'external'];
+  const LABELS: Record<Exclude<Filter, 'all'>, string> = { mine: '이 블로그', external: '외부' };
+  const BUTTON_CLASS =
+    'h-9 min-w-9 rounded-md px-2 tabular-nums text-neutral-500 transition-colors hover:bg-neutral-100 aria-[current=page]:bg-neutral-900 aria-[current=page]:text-white disabled:text-neutral-300 disabled:hover:bg-transparent';
 
-  const links = document.querySelectorAll<HTMLAnchorElement>('.filter-link');
-  const sections = document.querySelectorAll<HTMLElement>('[data-section]');
+  interface Section {
+    key: Exclude<Filter, 'all'>;
+    el: HTMLElement;
+    list: HTMLUListElement | null;
+    items: HTMLLIElement[];
+    empty: HTMLElement;
+    pager: HTMLElement | null;
+    perPage: number; // 0 = 페이지 나누지 않음
+    matched: number;
+  }
 
-  function apply(filter: Filter) {
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('.filter-link')];
+  const input = document.querySelector<HTMLInputElement>('#post-search')!;
+  const status = document.querySelector<HTMLElement>('[data-status]')!;
+  const sections: Section[] = [...document.querySelectorAll<HTMLElement>('[data-section]')].map((el) => {
+    const list = el.querySelector<HTMLUListElement>('ul');
+    return {
+      key: el.dataset.section as Section['key'],
+      el,
+      list,
+      items: list ? [...list.querySelectorAll<HTMLLIElement>('li[data-search]')] : [],
+      empty: el.querySelector<HTMLElement>('[data-empty]')!,
+      pager: el.querySelector<HTMLElement>('[data-pager]'),
+      perPage: Number(el.dataset.perPage) || 0,
+      matched: 0,
+    };
+  });
+
+  document.querySelectorAll<HTMLElement>('[data-js-only]').forEach((el) => (el.hidden = false));
+
+  // ── 상태 (URL에서 시작) ─────────────────────────────────────
+  const params = new URLSearchParams(location.search);
+  let filter: Filter = FILTERS.includes(params.get('filter') as Filter) ? (params.get('filter') as Filter) : 'all';
+  let query = params.get('q') ?? '';
+  let page = Math.max(1, Math.floor(Number(params.get('page'))) || 1);
+  input.value = query;
+
+  // ── 페이지 버튼 ────────────────────────────────────────────
+  /** 1 … 4 5 6 … 20 처럼 처음·끝·현재 주변만 보여준다 */
+  function pageWindow(current: number, total: number): (number | '…')[] {
+    const pages = [...new Set([1, current - 1, current, current + 1, total])]
+      .filter((p) => p >= 1 && p <= total)
+      .sort((a, b) => a - b);
+    const out: (number | '…')[] = [];
+    pages.forEach((p, i) => {
+      if (i > 0 && p - pages[i - 1] > 1) out.push('…');
+      out.push(p);
+    });
+    return out;
+  }
+
+  function pageButton(section: Section, label: string, target: number, opts: { current?: boolean; disabled?: boolean; aria?: string }) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = BUTTON_CLASS;
+    b.textContent = label;
+    b.disabled = Boolean(opts.disabled);
+    if (opts.current) b.setAttribute('aria-current', 'page');
+    if (opts.aria) b.setAttribute('aria-label', opts.aria);
+    b.addEventListener('click', () => {
+      page = target;
+      render();
+      if (section.el.getBoundingClientRect().top < 0) section.el.scrollIntoView({ block: 'start' });
+    });
+    return b;
+  }
+
+  function renderPager(section: Section, total: number) {
+    const pager = section.pager!;
+    pager.replaceChildren();
+    pager.hidden = total <= 1;
+    if (total <= 1) return;
+    pager.append(pageButton(section, '‹', page - 1, { disabled: page === 1, aria: '이전 페이지' }));
+    for (const p of pageWindow(page, total)) {
+      if (p === '…') {
+        const s = document.createElement('span');
+        s.className = 'px-1 text-neutral-300';
+        s.textContent = '…';
+        s.setAttribute('aria-hidden', 'true');
+        pager.append(s);
+      } else {
+        pager.append(pageButton(section, String(p), p, { current: p === page, aria: `${p}페이지` }));
+      }
+    }
+    pager.append(pageButton(section, '›', page + 1, { disabled: page === total, aria: '다음 페이지' }));
+  }
+
+  // ── 렌더링 ─────────────────────────────────────────────────
+  function renderSection(section: Section, terms: string[]) {
+    if (!section.list) return; // 글이 하나도 없는 섹션은 서버에서 그린 안내문 그대로
+    const matched = section.items.filter((li) => terms.every((t) => li.dataset.search!.includes(t)));
+    section.matched = matched.length;
+
+    let visible = matched;
+    if (section.perPage > 0) {
+      const total = Math.max(1, Math.ceil(matched.length / section.perPage));
+      page = Math.min(Math.max(1, page), total);
+      visible = matched.slice((page - 1) * section.perPage, page * section.perPage);
+      renderPager(section, total);
+    }
+    const shown = new Set(visible);
+    section.items.forEach((li) => (li.hidden = !shown.has(li)));
+    section.list.hidden = matched.length === 0;
+    section.empty.hidden = matched.length > 0;
+  }
+
+  function render() {
     links.forEach((a) => {
       if (a.dataset.filter === filter) a.setAttribute('aria-current', 'true');
       else a.removeAttribute('aria-current');
     });
     sections.forEach((s) => {
-      const show = filter === 'all' || s.dataset.section === filter;
-      s.hidden = !show;
-      s.classList.toggle('filtered-only', filter !== 'all');
+      s.el.hidden = !(filter === 'all' || s.key === filter);
+      s.el.classList.toggle('filtered-only', filter !== 'all');
     });
+
+    const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    sections.forEach((s) => renderSection(s, terms));
+
+    const shownSections = sections.filter((s) => !s.el.hidden && s.list);
+    status.hidden = terms.length === 0;
+    status.textContent =
+      shownSections.length > 1
+        ? shownSections.map((s) => `${LABELS[s.key]} ${s.matched}개`).join(' · ')
+        : `${shownSections[0]?.matched ?? 0}개 찾음`;
+
+    syncUrl();
   }
 
-  function current(): Filter {
-    const f = new URLSearchParams(location.search).get('filter') as Filter | null;
-    return f && FILTERS.includes(f) ? f : 'all';
+  function syncUrl() {
+    const url = new URL(location.href);
+    const set = (k: string, v: string | null) => (v ? url.searchParams.set(k, v) : url.searchParams.delete(k));
+    set('filter', filter === 'all' ? null : filter);
+    set('q', query.trim() || null);
+    set('page', page > 1 ? String(page) : null);
+    history.replaceState(null, '', url);
   }
 
+  // ── 이벤트 ─────────────────────────────────────────────────
   links.forEach((a) =>
     a.addEventListener('click', (e) => {
       e.preventDefault();
-      // 검색어·페이지(q, page)는 유지하고 filter만 바꾼다
-      const url = new URL(location.href);
-      const key = a.dataset.filter;
-      if (!key || key === 'all') url.searchParams.delete('filter');
-      else url.searchParams.set('filter', key);
-      history.replaceState(null, '', url);
-      apply(current());
+      filter = (a.dataset.filter as Filter) ?? 'all';
+      render();
     }),
   );
 
-  apply(current());
+  input.addEventListener('input', () => {
+    query = input.value;
+    page = 1;
+    render();
+  });
+
+  render();
 </script>

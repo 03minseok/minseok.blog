@@ -1,0 +1,45 @@
+---
+/**
+ * 이 블로그 글 목록: 한 줄에 글 하나, 사진은 왼쪽 (4:3 썸네일)
+ * 구분선·data-search 규칙은 ExternalPostList와 같다 (검색·숨김 처리 공용)
+ */
+import { Image } from 'astro:assets';
+import { formatDate, isoDate, type Post } from '../lib/posts';
+
+interface Props {
+  posts: Post[];
+}
+
+const { posts } = Astro.props;
+---
+
+<ul class="border-b border-neutral-100">
+  {
+    posts.map((post) => {
+      const { title, date, image, imageAlt, caption, place } = post.data;
+      const search = [title, caption, place].filter(Boolean).join(' ').toLowerCase();
+      return (
+        <li class="border-t border-neutral-100" data-search={search}>
+          <a href={`/posts/${post.id}`} class="group flex items-center gap-4 py-4">
+            <div class="w-28 shrink-0 overflow-hidden rounded-md bg-neutral-100 sm:w-36">
+              <Image
+                src={image}
+                alt={imageAlt ?? title}
+                widths={[112, 144, 224, 288, 432]}
+                sizes="(min-width: 640px) 144px, 112px"
+                class="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+              />
+            </div>
+            <div class="min-w-0 flex-1">
+              <h3 class="font-semibold leading-snug group-hover:underline group-hover:underline-offset-2">{title}</h3>
+              {caption && <p class="mt-1 line-clamp-1 text-sm text-neutral-500">{caption}</p>}
+              <time datetime={isoDate(date)} class="mt-1.5 block text-xs tabular-nums text-neutral-400">
+                {formatDate(date)}
+              </time>
+            </div>
+          </a>
+        </li>
+      );
+    })
+  }
+</ul>
