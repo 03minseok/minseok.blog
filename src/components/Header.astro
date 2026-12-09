@@ -7,14 +7,14 @@ const { siteName } = Astro.props;
 
 const menus = [
   { href: '/', label: '홈' },
-  { href: '/posts', label: '작성글' },
   { href: '/about', label: '소개' },
 ];
 
-// 끝 슬래시를 제거해서 비교 (/posts/ → /posts)
+// 끝 슬래시를 제거해서 비교 (/about/ → /about)
 const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
+// 홈이 글 목록이므로 글 상세(/posts/…)에서도 홈을 활성으로 표시
 const isActive = (href: string) =>
-  href === '/' ? path === '/' : path === href || path.startsWith(`${href}/`);
+  href === '/' ? path === '/' || path.startsWith('/posts/') : path === href || path.startsWith(`${href}/`);
 ---
 
 <header class="border-b border-neutral-100">

@@ -19,9 +19,10 @@ src/
   content.config.ts        # Content Collections 정의 (posts)
   content/posts/<slug>/    # 글 하나 = 폴더 하나 (index.md + 사진)
   lib/posts.ts             # 글 목록(최신순, draft 제외)·날짜 표시
-  components/              # PostList, SectionHeader, Header, Footer
+  components/              # PostList, Header(메뉴: 홈·소개), Footer
   layouts/BaseLayout.astro
-  pages/                   # index, posts/index(검색·페이지), posts/[slug], about(소개)
+  pages/                   # index(글 목록·검색·페이지), posts/[slug](글 상세), about(소개)
+astro.config.mjs           # Tailwind, /posts → / 리다이렉트
 ```
 
 ## 규칙
