@@ -1,25 +1,18 @@
 ---
-/** 섹션 제목 + 우상단 "더보기" 링크 (홈, 작성글 전체 탭) */
+/** 섹션 제목 + 우상단 "더보기" 링크 */
 interface Props {
   title: string;
   moreHref?: string;
-  /** 작성글 페이지에서 새로고침 없이 탭을 바꿀 때 쓰는 filter 키 */
-  switchTo?: string;
 }
 
-const { title, moreHref, switchTo } = Astro.props;
+const { title, moreHref } = Astro.props;
 ---
 
-<!-- data-heading: 작성글 페이지에서 탭 하나만 볼 때 제목 줄을 숨기는 표시 -->
-<div data-heading class="mb-4 flex items-baseline justify-between gap-4">
+<div class="mb-4 flex items-baseline justify-between gap-4">
   <h2 class="text-sm font-semibold text-neutral-400">{title}</h2>
   {
     moreHref && (
-      <a
-        href={moreHref}
-        data-switch={switchTo}
-        class="-my-1 py-1 text-sm text-neutral-500 transition-colors hover:text-neutral-900"
-      >
+      <a href={moreHref} class="-my-1 py-1 text-sm text-neutral-500 transition-colors hover:text-neutral-900">
         더보기 →
       </a>
     )

@@ -1,21 +1,16 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostList from '../components/PostList.astro';
-import ExternalPostList from '../components/ExternalPostList.astro';
 import SectionHeader from '../components/SectionHeader.astro';
 import { getPosts } from '../lib/posts';
-import { getExternalPosts } from '../lib/external';
 
 const RECENT_COUNT = 6;
-const EXTERNAL_COUNT = 5;
-
 const posts = await getPosts();
-const external = getExternalPosts();
 ---
 
 <BaseLayout>
   <section>
-    <SectionHeader title="최근 글" moreHref="/posts?filter=mine" />
+    <SectionHeader title="최근 글" moreHref="/posts" />
     {
       posts.length > 0 ? (
         <PostList posts={posts.slice(0, RECENT_COUNT)} />
@@ -24,13 +19,4 @@ const external = getExternalPosts();
       )
     }
   </section>
-
-  {
-    external.length > 0 && (
-      <section class="mt-16">
-        <SectionHeader title="외부 글" moreHref="/posts?filter=external" />
-        <ExternalPostList posts={external.slice(0, EXTERNAL_COUNT)} />
-      </section>
-    )
-  }
 </BaseLayout>

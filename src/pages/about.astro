@@ -1,8 +1,33 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+
+const links = [
+  { label: 'GitHub', href: 'https://github.com/03minseok' },
+  { label: 'Velog', href: 'https://velog.io/@03minseok' },
+];
 ---
 
-<BaseLayout title="활동">
-  <h1 class="text-2xl font-bold tracking-tight">활동</h1>
-  <p class="mt-6 text-sm text-neutral-400">활동 타임라인을 준비하고 있어요.</p>
+<BaseLayout title="소개">
+  <h1 class="text-2xl font-bold tracking-tight">소개</h1>
+
+  <div class="mt-6 space-y-1 leading-relaxed text-neutral-700">
+    <p>소개할 문구는 생각중</p>
+  </div>
+
+  <ul class="mt-10 space-y-2 text-sm">
+    {
+      links.map(({ label, href }) => (
+        <li>
+          <a
+            href={href}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-neutral-500 underline-offset-2 transition-colors hover:text-neutral-900 hover:underline"
+          >
+            {label} ↗<span class="sr-only">(새 탭에서 열림)</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
 </BaseLayout>

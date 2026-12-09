@@ -1,7 +1,8 @@
 ---
 /**
  * 이 블로그 글 목록: 한 줄에 글 하나, 사진은 왼쪽 (4:3 썸네일)
- * 구분선·data-search 규칙은 ExternalPostList와 같다 (검색·숨김 처리 공용)
+ * data-search: 작성글 페이지 검색용 (제목·캡션·장소, 소문자)
+ * 구분선은 li마다 border-t + ul의 border-b (검색·페이지로 li를 숨겨도 선이 겹치지 않게)
  */
 import { Image } from 'astro:assets';
 import { formatDate, isoDate, type Post } from '../lib/posts';
