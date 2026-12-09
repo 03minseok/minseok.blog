@@ -22,7 +22,8 @@ src/
   components/              # PostList, Header(메뉴: 홈·소개), Footer
   layouts/BaseLayout.astro
   pages/                   # index(글 목록·검색·페이지), posts/[slug](글 상세), about(소개)
-astro.config.mjs           # Tailwind, /posts → / 리다이렉트
+astro.config.mjs           # site(배포 주소, OG용), Tailwind, /posts → / 리다이렉트
+public/                    # favicon.svg·ico, apple-touch-icon.png, og-default.png(홈·소개 미리보기)
 ```
 
 ## 규칙

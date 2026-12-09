@@ -19,7 +19,14 @@ const { Content } = await render(post);
 const hasBody = Boolean(post.body?.trim());
 ---
 
-<BaseLayout title={title} description={caption ?? title}>
+<BaseLayout
+  title={title}
+  description={caption ?? title}
+  image={image}
+  imageAlt={imageAlt ?? title}
+  type="article"
+  publishedAt={date}
+>
   <article>
     <Image
       src={image}
