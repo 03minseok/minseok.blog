@@ -37,7 +37,7 @@
     "title": "동시성 문제와 해결 방법 — 보호자 연결 기능",
     "url": "https://velog.io/@03minseok/%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C%EC%99%80-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95-%EB%B3%B4%ED%98%B8%EC%9E%90-%EC%97%B0%EA%B2%B0-%EA%B8%B0%EB%8A%A5",
     "publishedAt": "2026-11-28T08:08:28.000Z",
-    "thumbnail": null
+    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/b9fd0b34-7c72-4c12-a10e-a6442298ec81/image.png"
   },
   {
     "id": "naver:https://blog.naver.com/iris15977/224485471673",
@@ -221,7 +221,7 @@
     "title": "Spring Security 파헤치기 (3.1부) — 소셜 로그인 도입 리팩터링",
     "url": "https://velog.io/@03minseok/Spring-Security-%ED%8C%8C%ED%97%A4%EC%B9%98%EA%B8%B0-3%EB%B6%80-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%A6%AC%ED%8C%A9%ED%84%B0%EB%A7%81",
     "publishedAt": "2026-08-11T05:01:20.000Z",
-    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/64d88d94-da02-4760-8971-f5d4be38473a/image.png"
+    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/ab5b2b2c-1388-480d-aa3f-5dc7ad6e6daa/image.png"
   },
   {
     "id": "velog:https://velog.io/@03minseok/JWT-%ED%86%A0%ED%81%B0-%EB%A7%8C%EB%A3%8C-%EB%A6%AC%ED%8C%A9%ED%84%B0%EB%A7%81-...-Spring-Security-2.5%EB%B6%80",
@@ -237,7 +237,7 @@
     "title": "Spring Security 파헤치기 (2부) — ?userId=1을 JWT로 바꾸기",
     "url": "https://velog.io/@03minseok/Spring-Security-%ED%8C%8C%ED%97%A4%EC%B9%98%EA%B8%B0-2%EB%B6%80-userId1%EC%9D%84-JWT%EB%A1%9C-%EB%B0%94%EA%BE%B8%EA%B8%B0",
     "publishedAt": "2026-08-04T08:38:18.000Z",
-    "thumbnail": null
+    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/15b84798-9ffc-4cd0-a6b5-6722b102c8f8/image.png"
   },
   {
     "id": "velog:https://velog.io/@03minseok/Spring-Security-%ED%8C%8C%ED%97%A4%EC%B9%98%EA%B8%B0-1%EB%B6%80-%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80-%EA%B7%B8%EB%A6%AC%EA%B3%A0-JWT",
@@ -245,7 +245,7 @@
     "title": "Spring Security 파헤치기 (1부) — 인증, 인가, 그리고 JWT",
     "url": "https://velog.io/@03minseok/Spring-Security-%ED%8C%8C%ED%97%A4%EC%B9%98%EA%B8%B0-1%EB%B6%80-%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80-%EA%B7%B8%EB%A6%AC%EA%B3%A0-JWT",
     "publishedAt": "2026-08-04T04:07:33.000Z",
-    "thumbnail": null
+    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/c59ab4cf-7de6-4e5c-bf7f-4f43fbd8e415/image.png"
   },
   {
     "id": "velog:https://velog.io/@03minseok/%EB%8F%84%EB%A9%94%EC%9D%B8%EA%B0%9C%EB%85%90%EA%B3%BC-%EB%8F%84%EB%A9%94%EC%9D%B8%EC%9D%B4-%EC%82%AC%EC%9A%A9%EB%90%98%EB%8A%94-%EA%B2%BD%EC%9A%B0",
@@ -253,7 +253,7 @@
     "title": "도메인개념과 도메인이 사용되는 경우",
     "url": "https://velog.io/@03minseok/%EB%8F%84%EB%A9%94%EC%9D%B8%EA%B0%9C%EB%85%90%EA%B3%BC-%EB%8F%84%EB%A9%94%EC%9D%B8%EC%9D%B4-%EC%82%AC%EC%9A%A9%EB%90%98%EB%8A%94-%EA%B2%BD%EC%9A%B0",
     "publishedAt": "2026-07-30T07:15:50.000Z",
-    "thumbnail": null
+    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/60882f1c-f2ec-4777-9b62-9c0741f77855/image.png"
   },
   {
     "id": "velog:https://velog.io/@03minseok/%EC%99%B8%EB%9E%98%ED%82%A4-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%EA%B3%BC-%EC%86%8C%ED%94%84%ED%8A%B8-%EB%94%9C%EB%A6%AC%ED%8A%B8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85",
@@ -261,7 +261,7 @@
     "title": "외래키 트러블 슈팅과 소프트 딜리트 트러블 슈팅",
     "url": "https://velog.io/@03minseok/%EC%99%B8%EB%9E%98%ED%82%A4-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%EA%B3%BC-%EC%86%8C%ED%94%84%ED%8A%B8-%EB%94%9C%EB%A6%AC%ED%8A%B8-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85",
     "publishedAt": "2026-07-29T09:35:18.000Z",
-    "thumbnail": null
+    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/a3ce1d86-4cd3-4bd1-8cd9-76484e0db057/image.png"
   },
   {
     "id": "velog:https://velog.io/@03minseok/DTO%EC%99%80-%EC%97%94%ED%8B%B0%ED%8B%B0-%EC%82%AC%EC%9D%B4-toEntity%EC%99%80-from",
@@ -277,7 +277,7 @@
     "title": "왜 JPA는 N+1 문제를 그냥 두었을까에 대한 고찰과 안전한 기본값",
     "url": "https://velog.io/@03minseok/%EC%99%9C-JPA%EB%8A%94-N1-%EB%AC%B8%EC%A0%9C%EB%A5%BC-%EA%B7%B8%EB%83%A5-%EB%91%90%EC%97%88%EC%9D%84%EA%B9%8C%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0%EA%B3%BC-%EC%95%88%EC%A0%84%ED%95%9C-%EA%B8%B0%EB%B3%B8%EA%B0%92",
     "publishedAt": "2026-07-12T07:52:44.000Z",
-    "thumbnail": null
+    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/a7385ce3-33ab-4da2-a9fd-cbe97e89f52d/image.png"
   },
   {
     "id": "velog:https://velog.io/@03minseok/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91-%EC%A0%84-%EC%8A%A4%EC%BC%88%EB%A0%88%ED%86%A4-%EC%BD%94%EB%93%9C-%EC%A0%84%EC%97%AD-%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC",
@@ -285,7 +285,7 @@
     "title": "프로젝트 시작 전 스켈레톤 코드: 전역 예외 처리",
     "url": "https://velog.io/@03minseok/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91-%EC%A0%84-%EC%8A%A4%EC%BC%88%EB%A0%88%ED%86%A4-%EC%BD%94%EB%93%9C-%EC%A0%84%EC%97%AD-%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC",
     "publishedAt": "2026-07-11T04:57:00.000Z",
-    "thumbnail": null
+    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/a2b6ca23-478c-442f-8d3b-f74d13d537e3/image.png"
   },
   {
     "id": "velog:https://velog.io/@03minseok/LAZY%EB%8A%94N1%EC%9D%98%ED%95%B4%EA%B2%B0%EC%B1%85%EC%9D%B4%EC%95%84%EB%8B%88%EB%8B%A4",
@@ -293,7 +293,7 @@
     "title": "LAZY는 N+1의 해결책이 아니다",
     "url": "https://velog.io/@03minseok/LAZY%EB%8A%94N1%EC%9D%98%ED%95%B4%EA%B2%B0%EC%B1%85%EC%9D%B4%EC%95%84%EB%8B%88%EB%8B%A4",
     "publishedAt": "2026-07-06T07:00:41.000Z",
-    "thumbnail": null
+    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/224d09bf-31ad-4363-801a-916e42535ce2/image.png"
   },
   {
     "id": "velog:https://velog.io/@03minseok/%EB%A1%9C%EC%BB%AC-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%A0%80%EC%9E%A5%EC%86%8C-S3-%EC%A0%84%ED%99%98-%EA%B3%BC%EC%A0%95-%EC%A0%95%EB%A6%AC",
@@ -301,7 +301,7 @@
     "title": "로컬 이미지 저장소 -> S3 전환 과정 정리",
     "url": "https://velog.io/@03minseok/%EB%A1%9C%EC%BB%AC-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%A0%80%EC%9E%A5%EC%86%8C-S3-%EC%A0%84%ED%99%98-%EA%B3%BC%EC%A0%95-%EC%A0%95%EB%A6%AC",
     "publishedAt": "2026-07-05T16:13:25.000Z",
-    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/fa40f385-957d-4f11-b0d9-2536643c68a2/image.png"
+    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/92e1294c-c69f-41ed-a816-5974e47b6656/image.jpg"
   },
   {
     "id": "naver:https://blog.naver.com/iris15977/224335494969",
@@ -344,6 +344,14 @@
     "thumbnail": "https://blogthumb.pstatic.net/MjAyNjA2MTRfMTgw/MDAxNzgxNDIwODY2MDM3.zgRbqbu07LxZlcAmbieMJiOJzb__guqQEcM7dXGw3jgg.jwTB5tDfltkcKUO4ehgFHPc7cBm6zWQLZFPuokVXHG4g.PNG/스크린샷_2026-06-14_160742.png?type=s3"
   },
   {
+    "id": "velog:https://velog.io/@03minseok/%EC%8A%A4%ED%94%84%EB%A7%81-MVC-%EC%9A%94%EC%B2%AD%EC%9D%91%EB%8B%B5-%ED%9D%90%EB%A6%84-%EC%A0%95%EB%A6%AC-DTO-%ED%99%9C%EC%9A%A9",
+    "source": "velog",
+    "title": "스프링 MVC 요청/응답 흐름 정리 + DTO 활용",
+    "url": "https://velog.io/@03minseok/%EC%8A%A4%ED%94%84%EB%A7%81-MVC-%EC%9A%94%EC%B2%AD%EC%9D%91%EB%8B%B5-%ED%9D%90%EB%A6%84-%EC%A0%95%EB%A6%AC-DTO-%ED%99%9C%EC%9A%A9",
+    "publishedAt": "2026-06-13T09:57:53.267Z",
+    "thumbnail": null
+  },
+  {
     "id": "naver:https://blog.naver.com/iris15977/224314883293",
     "source": "naver",
     "title": "[스프링 MVC 1편] - MVC 구조 이해(simple)",
@@ -376,6 +384,30 @@
     "thumbnail": "https://blogthumb.pstatic.net/MjAyNjA2MTFfOCAg/MDAxNzgxMTU0ODc0NzUy.2EcohZC4sXZJdnNVJUiDRA1gmm2oV5sE41SDIiQ74sUg.cMWobeXTtcCvJFG8_CT5iTtn6ne6PwEySBbOkUmS1l4g.PNG/제목_없음.png?type=s3"
   },
   {
+    "id": "velog:https://velog.io/@03minseok/Spring-JPA-%EC%97%94%ED%8B%B0%ED%8B%B0%EB%A5%BC-%EC%A7%81%EC%A0%91-%EB%B0%98%ED%99%98%ED%95%98%EB%A9%B4-%EC%95%88%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0-%EC%88%9C%ED%99%98-%EC%B0%B8%EC%A1%B0-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85",
+    "source": "velog",
+    "title": "Spring JPA 엔티티를 직접 반환하면 안되는 이유 - 순환 참조 트러블슈팅",
+    "url": "https://velog.io/@03minseok/Spring-JPA-%EC%97%94%ED%8B%B0%ED%8B%B0%EB%A5%BC-%EC%A7%81%EC%A0%91-%EB%B0%98%ED%99%98%ED%95%98%EB%A9%B4-%EC%95%88%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0-%EC%88%9C%ED%99%98-%EC%B0%B8%EC%A1%B0-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85",
+    "publishedAt": "2026-06-10T13:02:13.559Z",
+    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/71902ff2-8183-4f26-89d1-4bbc7354d35a/image.png"
+  },
+  {
+    "id": "velog:https://velog.io/@03minseok/HttpSession%EC%97%90-%EC%A0%80%EC%9E%A5%ED%96%88%EB%8A%94%EB%8D%B0-SessionStorage-%EC%97%90%EC%84%9C-null%EC%9D%B4-%EB%82%98%EC%98%A8-%EC%9D%B4%EC%9C%A0",
+    "source": "velog",
+    "title": "HttpSession에 저장했는데 SessionStorage 에서 null이 나온 이유",
+    "url": "https://velog.io/@03minseok/HttpSession%EC%97%90-%EC%A0%80%EC%9E%A5%ED%96%88%EB%8A%94%EB%8D%B0-SessionStorage-%EC%97%90%EC%84%9C-null%EC%9D%B4-%EB%82%98%EC%98%A8-%EC%9D%B4%EC%9C%A0",
+    "publishedAt": "2026-06-05T01:28:03.241Z",
+    "thumbnail": null
+  },
+  {
+    "id": "velog:https://velog.io/@03minseok/Spring-Boot-React-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0-RestController-CORS",
+    "source": "velog",
+    "title": "Spring Boot + React 연결하기 - @RestController, CORS 리팩토링",
+    "url": "https://velog.io/@03minseok/Spring-Boot-React-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0-RestController-CORS",
+    "publishedAt": "2026-06-03T23:22:14.614Z",
+    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/9f90257d-6b4f-4b56-90bf-24d3103b056e/image.png"
+  },
+  {
     "id": "naver:https://blog.naver.com/iris15977/224304628343",
     "source": "naver",
     "title": "[React] 핵심 개념 정리 - Props, State, useRef, Hook",
@@ -384,12 +416,28 @@
     "thumbnail": null
   },
   {
+    "id": "velog:https://velog.io/@03minseok/%EB%A6%AC%EC%95%A1%ED%8A%B8React-%EC%B4%88%EA%B8%B0-%ED%8C%8C%EC%9D%BC-%EA%B5%AC%EC%A1%B0-%EC%A0%95%EB%A6%AC",
+    "source": "velog",
+    "title": "리액트(React) 초기 파일 구조 스프링 부트와 매칭해서 정리",
+    "url": "https://velog.io/@03minseok/%EB%A6%AC%EC%95%A1%ED%8A%B8React-%EC%B4%88%EA%B8%B0-%ED%8C%8C%EC%9D%BC-%EA%B5%AC%EC%A1%B0-%EC%A0%95%EB%A6%AC",
+    "publishedAt": "2026-06-02T10:54:04.074Z",
+    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/9f2d4c91-4f46-47a3-b1c7-eda217582f5f/image.png"
+  },
+  {
     "id": "naver:https://blog.naver.com/iris15977/224303955815",
     "source": "naver",
     "title": "[정리] React.js",
     "url": "https://blog.naver.com/iris15977/224303955815",
     "publishedAt": "2026-06-02T07:33:35.000Z",
     "thumbnail": "https://blogthumb.pstatic.net/MjAyNjA2MDJfMTgz/MDAxNzgwMzgwNjM0OTg5.BEn3GUbxthy7piXPb8ki0s9-k77nhpRMz9E7UiRoil8g.n6HhncqMTsroT_MjrFQvZFoP50OGi5d6K5VfLRphV7Eg.PNG/스크린샷_2026-06-02_151029.png?type=s3"
+  },
+  {
+    "id": "velog:https://velog.io/@03minseok/JPA-%EC%97%B0%EA%B4%80%EA%B4%80%EA%B3%84-%EB%A7%A4%ED%95%91-ManyToMany%EC%99%80-%EC%A4%91%EA%B0%84-%EC%97%94%ED%8B%B0%ED%8B%B0",
+    "source": "velog",
+    "title": "JPA 연관관계 매핑 - @ManyToMany와 중간 엔티티",
+    "url": "https://velog.io/@03minseok/JPA-%EC%97%B0%EA%B4%80%EA%B4%80%EA%B3%84-%EB%A7%A4%ED%95%91-ManyToMany%EC%99%80-%EC%A4%91%EA%B0%84-%EC%97%94%ED%8B%B0%ED%8B%B0",
+    "publishedAt": "2026-06-01T07:36:06.692Z",
+    "thumbnail": "https://velog.velcdn.com/images/03minseok/post/c63c0ed9-9d2d-4478-a62e-0788b434c6bf/image.png"
   },
   {
     "id": "naver:https://blog.naver.com/iris15977/224297186988",
@@ -557,6 +605,950 @@
     "title": "[스프링 교과서] 2장 스프링 컨텍스트: 빈 정의 - @Bean 이용한 빈 등록",
     "url": "https://blog.naver.com/iris15977/224250043076",
     "publishedAt": "2026-04-12T14:37:29.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224245755410",
+    "source": "naver",
+    "title": "[스프링 교과서] 1장 현실 세계의 스프링",
+    "url": "https://blog.naver.com/iris15977/224245755410",
+    "publishedAt": "2026-04-07T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224242686020",
+    "source": "naver",
+    "title": "[정리] Spring Boot 기본개념",
+    "url": "https://blog.naver.com/iris15977/224242686020",
+    "publishedAt": "2026-04-05T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224241266891",
+    "source": "naver",
+    "title": "빈 스코프-프로토타입 스코프",
+    "url": "https://blog.naver.com/iris15977/224241266891",
+    "publishedAt": "2026-04-04T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224241294150",
+    "source": "naver",
+    "title": "빈 스코프 - 웹 스코프",
+    "url": "https://blog.naver.com/iris15977/224241294150",
+    "publishedAt": "2026-04-04T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224240653249",
+    "source": "naver",
+    "title": "빈 생명주기 콜백",
+    "url": "https://blog.naver.com/iris15977/224240653249",
+    "publishedAt": "2026-04-03T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224239546680",
+    "source": "naver",
+    "title": "@Autowired 여러 빈 조회",
+    "url": "https://blog.naver.com/iris15977/224239546680",
+    "publishedAt": "2026-04-02T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224232263677",
+    "source": "naver",
+    "title": "컴포넌트 스캔",
+    "url": "https://blog.naver.com/iris15977/224232263677",
+    "publishedAt": "2026-03-27T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224232582285",
+    "source": "naver",
+    "title": "의존관계 자동 주입",
+    "url": "https://blog.naver.com/iris15977/224232582285",
+    "publishedAt": "2026-03-27T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224230675911",
+    "source": "naver",
+    "title": "싱글톤 컨테이너",
+    "url": "https://blog.naver.com/iris15977/224230675911",
+    "publishedAt": "2026-03-25T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224229619081",
+    "source": "naver",
+    "title": "스프링 컨테이너와 스프링 빈",
+    "url": "https://blog.naver.com/iris15977/224229619081",
+    "publishedAt": "2026-03-24T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224228330961",
+    "source": "naver",
+    "title": "프로토콜 계층과 서비스 모델",
+    "url": "https://blog.naver.com/iris15977/224228330961",
+    "publishedAt": "2026-03-23T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224226126067",
+    "source": "naver",
+    "title": "스프링 핵심 원리 이해를 위한 예제에 객체 지향 원리 적용",
+    "url": "https://blog.naver.com/iris15977/224226126067",
+    "publishedAt": "2026-03-22T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224226985141",
+    "source": "naver",
+    "title": "예제에 스프링 적용",
+    "url": "https://blog.naver.com/iris15977/224226985141",
+    "publishedAt": "2026-03-22T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224222289503",
+    "source": "naver",
+    "title": "객체 지향 설계와 스프링",
+    "url": "https://blog.naver.com/iris15977/224222289503",
+    "publishedAt": "2026-03-18T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224222794354",
+    "source": "naver",
+    "title": "스프링 핵심 원리 이해를 위한 예제 설계",
+    "url": "https://blog.naver.com/iris15977/224222794354",
+    "publishedAt": "2026-03-18T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224217515758",
+    "source": "naver",
+    "title": "김영한 스프링 입문 기본",
+    "url": "https://blog.naver.com/iris15977/224217515758",
+    "publishedAt": "2026-03-14T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224213951519",
+    "source": "naver",
+    "title": "컬렉션 프레임워크 - 순회, 정렬",
+    "url": "https://blog.naver.com/iris15977/224213951519",
+    "publishedAt": "2026-03-11T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224211673991",
+    "source": "naver",
+    "title": "컬렉션 프레임워크 - Set",
+    "url": "https://blog.naver.com/iris15977/224211673991",
+    "publishedAt": "2026-03-09T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224211824211",
+    "source": "naver",
+    "title": "컬렉션 프레임워크 - Map, Stack, Queue",
+    "url": "https://blog.naver.com/iris15977/224211824211",
+    "publishedAt": "2026-03-09T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224210075350",
+    "source": "naver",
+    "title": "컬렉션 프레임워크 - 해시(Hash)",
+    "url": "https://blog.naver.com/iris15977/224210075350",
+    "publishedAt": "2026-03-08T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224205519146",
+    "source": "naver",
+    "title": "컬렉션 프레임워크 - List",
+    "url": "https://blog.naver.com/iris15977/224205519146",
+    "publishedAt": "2026-03-04T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224202975737",
+    "source": "naver",
+    "title": "컬렉션 프레임워크 - ArrayList, LinkedList",
+    "url": "https://blog.naver.com/iris15977/224202975737",
+    "publishedAt": "2026-03-02T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224201845328",
+    "source": "naver",
+    "title": "네트워크 코어와 패킷 교환구조, 지연",
+    "url": "https://blog.naver.com/iris15977/224201845328",
+    "publishedAt": "2026-03-01T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224196794104",
+    "source": "naver",
+    "title": "제네릭 활용",
+    "url": "https://blog.naver.com/iris15977/224196794104",
+    "publishedAt": "2026-02-25T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224195706713",
+    "source": "naver",
+    "title": "제네릭 객체",
+    "url": "https://blog.naver.com/iris15977/224195706713",
+    "publishedAt": "2026-02-24T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224194190009",
+    "source": "naver",
+    "title": "컴퓨터 네트워크와 인터넷 - 인터넷과 네트워크의 가장자리",
+    "url": "https://blog.naver.com/iris15977/224194190009",
+    "publishedAt": "2026-02-23T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224194430964",
+    "source": "naver",
+    "title": "제네릭(Generics)",
+    "url": "https://blog.naver.com/iris15977/224194430964",
+    "publishedAt": "2026-02-23T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224191974442",
+    "source": "naver",
+    "title": "실무 예외 처리 방안",
+    "url": "https://blog.naver.com/iris15977/224191974442",
+    "publishedAt": "2026-02-21T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224188753848",
+    "source": "naver",
+    "title": "자바 예외 처리 - 체크 예외, 언체크 예외",
+    "url": "https://blog.naver.com/iris15977/224188753848",
+    "publishedAt": "2026-02-19T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224189906995",
+    "source": "naver",
+    "title": "자바 예외 처리 도입",
+    "url": "https://blog.naver.com/iris15977/224189906995",
+    "publishedAt": "2026-02-19T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224188468824",
+    "source": "naver",
+    "title": "예외 처리 이론 - 예외 처리가 필요한 이유와 예외 계층",
+    "url": "https://blog.naver.com/iris15977/224188468824",
+    "publishedAt": "2026-02-18T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224185428421",
+    "source": "naver",
+    "title": "중첩 클래스 - 정적 중첩 클래스",
+    "url": "https://blog.naver.com/iris15977/224185428421",
+    "publishedAt": "2026-02-15T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224185501455",
+    "source": "naver",
+    "title": "중첩 클래스 - 내부 클래스",
+    "url": "https://blog.naver.com/iris15977/224185501455",
+    "publishedAt": "2026-02-15T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224185826101",
+    "source": "naver",
+    "title": "지역 클래스, 익명 클래스, 그리고 람다",
+    "url": "https://blog.naver.com/iris15977/224185826101",
+    "publishedAt": "2026-02-15T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224184820188",
+    "source": "naver",
+    "title": "날짜와 시간의 인터페이스",
+    "url": "https://blog.naver.com/iris15977/224184820188",
+    "publishedAt": "2026-02-14T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224183705217",
+    "source": "naver",
+    "title": "백준 1010 - 유연한 사고(순열과 조합)",
+    "url": "https://blog.naver.com/iris15977/224183705217",
+    "publishedAt": "2026-02-13T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224183785029",
+    "source": "naver",
+    "title": "열거형 Enum Type",
+    "url": "https://blog.naver.com/iris15977/224183785029",
+    "publishedAt": "2026-02-13T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224184116109",
+    "source": "naver",
+    "title": "날짜와 시간 라이브러리",
+    "url": "https://blog.naver.com/iris15977/224184116109",
+    "publishedAt": "2026-02-13T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224182713184",
+    "source": "naver",
+    "title": "Class, System, Random 클래스 정리",
+    "url": "https://blog.naver.com/iris15977/224182713184",
+    "publishedAt": "2026-02-12T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224183205983",
+    "source": "naver",
+    "title": "타입 안전 열거형 패턴(Type-Safe Enum Pattern)",
+    "url": "https://blog.naver.com/iris15977/224183205983",
+    "publishedAt": "2026-02-12T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224181554491",
+    "source": "naver",
+    "title": "가상화 - CPU 스케줄링",
+    "url": "https://blog.naver.com/iris15977/224181554491",
+    "publishedAt": "2026-02-11T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224181700560",
+    "source": "naver",
+    "title": "가상화 - 멀티 레벨 피드백 큐",
+    "url": "https://blog.naver.com/iris15977/224181700560",
+    "publishedAt": "2026-02-11T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224180665447",
+    "source": "naver",
+    "title": "래퍼 클래스",
+    "url": "https://blog.naver.com/iris15977/224180665447",
+    "publishedAt": "2026-02-10T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224179234994",
+    "source": "naver",
+    "title": "String 최적화와 메서드 체이닝",
+    "url": "https://blog.naver.com/iris15977/224179234994",
+    "publishedAt": "2026-02-09T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224176952192",
+    "source": "naver",
+    "title": "Object 클래스 개요",
+    "url": "https://blog.naver.com/iris15977/224176952192",
+    "publishedAt": "2026-02-08T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224177183074",
+    "source": "naver",
+    "title": "Object 클래스와 다형성(toString, equals)",
+    "url": "https://blog.naver.com/iris15977/224177183074",
+    "publishedAt": "2026-02-08T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224177724116",
+    "source": "naver",
+    "title": "불변 객체",
+    "url": "https://blog.naver.com/iris15977/224177724116",
+    "publishedAt": "2026-02-08T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224177954995",
+    "source": "naver",
+    "title": "String 클래스 개요",
+    "url": "https://blog.naver.com/iris15977/224177954995",
+    "publishedAt": "2026-02-08T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224173010998",
+    "source": "naver",
+    "title": "객체 지향 프로그래밍(OOP) - 다형성과 OCP(Open-Closed Principle)원칙",
+    "url": "https://blog.naver.com/iris15977/224173010998",
+    "publishedAt": "2026-02-04T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224171404884",
+    "source": "naver",
+    "title": "인터페이스 다중 구현과 활용",
+    "url": "https://blog.naver.com/iris15977/224171404884",
+    "publishedAt": "2026-02-03T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224171941730",
+    "source": "naver",
+    "title": "슬라이딩 윈도우(Sliding Window) 알고리즘",
+    "url": "https://blog.naver.com/iris15977/224171941730",
+    "publishedAt": "2026-02-03T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224169967871",
+    "source": "naver",
+    "title": "투 포인터(Two Pointer) 알고리즘 (백준 3273: 두 수의 합)",
+    "url": "https://blog.naver.com/iris15977/224169967871",
+    "publishedAt": "2026-02-02T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224170105677",
+    "source": "naver",
+    "title": "다형성 활용",
+    "url": "https://blog.naver.com/iris15977/224170105677",
+    "publishedAt": "2026-02-02T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224170275002",
+    "source": "naver",
+    "title": "추상 클래스와 인터페이스",
+    "url": "https://blog.naver.com/iris15977/224170275002",
+    "publishedAt": "2026-02-02T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224168912575",
+    "source": "naver",
+    "title": "다형성",
+    "url": "https://blog.naver.com/iris15977/224168912575",
+    "publishedAt": "2026-02-01T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224168935081",
+    "source": "naver",
+    "title": "다형성과 캐스팅",
+    "url": "https://blog.naver.com/iris15977/224168935081",
+    "publishedAt": "2026-02-01T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224168964538",
+    "source": "naver",
+    "title": "다형성과 메서드 오버라이딩",
+    "url": "https://blog.naver.com/iris15977/224168964538",
+    "publishedAt": "2026-02-01T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224164918797",
+    "source": "naver",
+    "title": "String(문자열) - equals()",
+    "url": "https://blog.naver.com/iris15977/224164918797",
+    "publishedAt": "2026-01-29T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224164213862",
+    "source": "naver",
+    "title": "가상화 - 제한적 직접 실행(Limited Direct Execution, LDE)",
+    "url": "https://blog.naver.com/iris15977/224164213862",
+    "publishedAt": "2026-01-28T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224164629228",
+    "source": "naver",
+    "title": "상속 - 접근 제어와 super",
+    "url": "https://blog.naver.com/iris15977/224164629228",
+    "publishedAt": "2026-01-28T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224163169712",
+    "source": "naver",
+    "title": "소수 - 에라토스테네스 체",
+    "url": "https://blog.naver.com/iris15977/224163169712",
+    "publishedAt": "2026-01-27T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224161835877",
+    "source": "naver",
+    "title": "상속 메모리 구조와 메서드 오버라이딩",
+    "url": "https://blog.naver.com/iris15977/224161835877",
+    "publishedAt": "2026-01-26T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224160583727",
+    "source": "naver",
+    "title": "가상화 - 프로세스 API",
+    "url": "https://blog.naver.com/iris15977/224160583727",
+    "publishedAt": "2026-01-25T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224160731790",
+    "source": "naver",
+    "title": "상속 개념",
+    "url": "https://blog.naver.com/iris15977/224160731790",
+    "publishedAt": "2026-01-25T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224159482187",
+    "source": "naver",
+    "title": "String(문자열) - replaceAll 함수와 정규식",
+    "url": "https://blog.naver.com/iris15977/224159482187",
+    "publishedAt": "2026-01-24T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224155031654",
+    "source": "naver",
+    "title": "final",
+    "url": "https://blog.naver.com/iris15977/224155031654",
+    "publishedAt": "2026-01-20T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224153815209",
+    "source": "naver",
+    "title": "String(문자열) - 중복 문자 제거하기: indexOf 활용",
+    "url": "https://blog.naver.com/iris15977/224153815209",
+    "publishedAt": "2026-01-19T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224151975258",
+    "source": "naver",
+    "title": "static",
+    "url": "https://blog.naver.com/iris15977/224151975258",
+    "publishedAt": "2026-01-18T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224151041846",
+    "source": "naver",
+    "title": "가상화 - 프로세스",
+    "url": "https://blog.naver.com/iris15977/224151041846",
+    "publishedAt": "2026-01-17T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224151112285",
+    "source": "naver",
+    "title": "String(문자열) 함수 - StringBuilder와 char[], 그리고 toString()",
+    "url": "https://blog.naver.com/iris15977/224151112285",
+    "publishedAt": "2026-01-17T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224146846761",
+    "source": "naver",
+    "title": "String(문자열) 함수 - split, indexOf, substring",
+    "url": "https://blog.naver.com/iris15977/224146846761",
+    "publishedAt": "2026-01-13T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224144944869",
+    "source": "naver",
+    "title": "운영체제: 아주 쉬운 세 가지 이야기",
+    "url": "https://blog.naver.com/iris15977/224144944869",
+    "publishedAt": "2026-01-12T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224143901949",
+    "source": "naver",
+    "title": "자바 메모리 구조와 스택",
+    "url": "https://blog.naver.com/iris15977/224143901949",
+    "publishedAt": "2026-01-11T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224142838401",
+    "source": "naver",
+    "title": "접근 제어자",
+    "url": "https://blog.naver.com/iris15977/224142838401",
+    "publishedAt": "2026-01-10T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224142919403",
+    "source": "naver",
+    "title": "캡슐화와 접근제어자",
+    "url": "https://blog.naver.com/iris15977/224142919403",
+    "publishedAt": "2026-01-10T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224135943930",
+    "source": "naver",
+    "title": "생성자 도입",
+    "url": "https://blog.naver.com/iris15977/224135943930",
+    "publishedAt": "2026-01-05T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224136811333",
+    "source": "naver",
+    "title": "패키지",
+    "url": "https://blog.naver.com/iris15977/224136811333",
+    "publishedAt": "2026-01-05T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224134156160",
+    "source": "naver",
+    "title": "생성자가 필요한 이유와 this",
+    "url": "https://blog.naver.com/iris15977/224134156160",
+    "publishedAt": "2026-01-03T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224126897171",
+    "source": "naver",
+    "title": "객체 지향 프로그래밍",
+    "url": "https://blog.naver.com/iris15977/224126897171",
+    "publishedAt": "2025-12-28T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224113474744",
+    "source": "naver",
+    "title": "변수",
+    "url": "https://blog.naver.com/iris15977/224113474744",
+    "publishedAt": "2025-12-16T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224105965235",
+    "source": "naver",
+    "title": "기본형과 참조형",
+    "url": "https://blog.naver.com/iris15977/224105965235",
+    "publishedAt": "2025-12-10T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224104685916",
+    "source": "naver",
+    "title": "배열",
+    "url": "https://blog.naver.com/iris15977/224104685916",
+    "publishedAt": "2025-12-09T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/224102056818",
+    "source": "naver",
+    "title": "개요 및 클래스와 객체",
+    "url": "https://blog.naver.com/iris15977/224102056818",
+    "publishedAt": "2025-12-07T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223974049084",
+    "source": "naver",
+    "title": "[백준]15552 - 빠른 A+B: BufferedReader & BufferedWriter",
+    "url": "https://blog.naver.com/iris15977/223974049084",
+    "publishedAt": "2025-08-17T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223731046940",
+    "source": "naver",
+    "title": "[Django] 폼과 ORM에서의 객체 수정",
+    "url": "https://blog.naver.com/iris15977/223731046940",
+    "publishedAt": "2025-01-19T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223724744862",
+    "source": "naver",
+    "title": "[정리]까마귀발 표기법",
+    "url": "https://blog.naver.com/iris15977/223724744862",
+    "publishedAt": "2025-01-12T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223657233379",
+    "source": "naver",
+    "title": "포인터와 연결된 구조",
+    "url": "https://blog.naver.com/iris15977/223657233379",
+    "publishedAt": "2024-11-11T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223657289506",
+    "source": "naver",
+    "title": "[정리]리스트",
+    "url": "https://blog.naver.com/iris15977/223657289506",
+    "publishedAt": "2024-11-11T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223641381770",
+    "source": "naver",
+    "title": "[정리]딥러닝",
+    "url": "https://blog.naver.com/iris15977/223641381770",
+    "publishedAt": "2024-10-30T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223637581690",
+    "source": "naver",
+    "title": "객체 지향 프로그래밍(OOP) with python",
+    "url": "https://blog.naver.com/iris15977/223637581690",
+    "publishedAt": "2024-10-28T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223637586721",
+    "source": "naver",
+    "title": "[정리] 스택",
+    "url": "https://blog.naver.com/iris15977/223637586721",
+    "publishedAt": "2024-10-28T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223637599921",
+    "source": "naver",
+    "title": "[정리] 큐",
+    "url": "https://blog.naver.com/iris15977/223637599921",
+    "publishedAt": "2024-10-28T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223638853819",
+    "source": "naver",
+    "title": "[정리] 덱",
+    "url": "https://blog.naver.com/iris15977/223638853819",
+    "publishedAt": "2024-10-28T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223591697203",
+    "source": "naver",
+    "title": "아나콘다 네비게이터에서 주피터 노트북 실행 안될 때",
+    "url": "https://blog.naver.com/iris15977/223591697203",
+    "publishedAt": "2024-09-21T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223575251245",
+    "source": "naver",
+    "title": "기본 정렬 알고리즘(버블, 선택, 삽입)",
+    "url": "https://blog.naver.com/iris15977/223575251245",
+    "publishedAt": "2024-09-06T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223564529606",
+    "source": "naver",
+    "title": "알고리즘의 시간 복잡도: 빅-오 표기법(Big-O Notation)",
+    "url": "https://blog.naver.com/iris15977/223564529606",
+    "publishedAt": "2024-08-28T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223553825317",
+    "source": "naver",
+    "title": "[정리]머신러닝 모델의 속도와 정확도를 높이는 방법",
+    "url": "https://blog.naver.com/iris15977/223553825317",
+    "publishedAt": "2024-08-19T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223550540327",
+    "source": "naver",
+    "title": "[정리]머신러닝 - 다항회귀",
+    "url": "https://blog.naver.com/iris15977/223550540327",
+    "publishedAt": "2024-08-16T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223551252550",
+    "source": "naver",
+    "title": "[정리]머신러닝 - 로지스틱 회귀",
+    "url": "https://blog.naver.com/iris15977/223551252550",
+    "publishedAt": "2024-08-16T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223550349968",
+    "source": "naver",
+    "title": "[정리]머신러닝 - 다중 선형 회귀(+: 경사하강법에서 적절한 코드를 사용했음에도 theta 값이 발산한다면...)",
+    "url": "https://blog.naver.com/iris15977/223550349968",
+    "publishedAt": "2024-08-15T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223547808847",
+    "source": "naver",
+    "title": "[정리]머신러닝-선형 회귀",
+    "url": "https://blog.naver.com/iris15977/223547808847",
+    "publishedAt": "2024-08-13T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223544188269",
+    "source": "naver",
+    "title": "Pandas 사용해 데이터 병합하고 그룹화하기",
+    "url": "https://blog.naver.com/iris15977/223544188269",
+    "publishedAt": "2024-08-10T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223539425283",
+    "source": "naver",
+    "title": "[정리]seaborn",
+    "url": "https://blog.naver.com/iris15977/223539425283",
+    "publishedAt": "2024-08-06T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223538678559",
+    "source": "naver",
+    "title": "[정리]통계 기본",
+    "url": "https://blog.naver.com/iris15977/223538678559",
+    "publishedAt": "2024-08-05T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223536673988",
+    "source": "naver",
+    "title": "[정리]Pandas",
+    "url": "https://blog.naver.com/iris15977/223536673988",
+    "publishedAt": "2024-08-04T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223536692138",
+    "source": "naver",
+    "title": "[정리]matplotlib",
+    "url": "https://blog.naver.com/iris15977/223536692138",
+    "publishedAt": "2024-08-04T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223536336863",
+    "source": "naver",
+    "title": "[정리]NumPy",
+    "url": "https://blog.naver.com/iris15977/223536336863",
+    "publishedAt": "2024-08-03T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223534705467",
+    "source": "naver",
+    "title": "[정리]배열, 구조체, 포인터",
+    "url": "https://blog.naver.com/iris15977/223534705467",
+    "publishedAt": "2024-08-02T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223534807860",
+    "source": "naver",
+    "title": "[정리]파이썬(with 데이터)",
+    "url": "https://blog.naver.com/iris15977/223534807860",
+    "publishedAt": "2024-08-02T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223533576555",
+    "source": "naver",
+    "title": "[정리]머신러닝",
+    "url": "https://blog.naver.com/iris15977/223533576555",
+    "publishedAt": "2024-08-01T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223533628987",
+    "source": "naver",
+    "title": "[정리]자료구조",
+    "url": "https://blog.naver.com/iris15977/223533628987",
+    "publishedAt": "2024-08-01T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223533670758",
+    "source": "naver",
+    "title": "[정리]알고리즘-재귀(순환)",
+    "url": "https://blog.naver.com/iris15977/223533670758",
+    "publishedAt": "2024-08-01T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223517776856",
+    "source": "naver",
+    "title": "[정리]JavaScript",
+    "url": "https://blog.naver.com/iris15977/223517776856",
+    "publishedAt": "2024-07-18T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223514123229",
+    "source": "naver",
+    "title": "[정리]PHP & MYSQL 연동 기본",
+    "url": "https://blog.naver.com/iris15977/223514123229",
+    "publishedAt": "2024-07-15T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223510710533",
+    "source": "naver",
+    "title": "[정리]PHP",
+    "url": "https://blog.naver.com/iris15977/223510710533",
+    "publishedAt": "2024-07-11T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223508656550",
+    "source": "naver",
+    "title": "[정리]MySQL",
+    "url": "https://blog.naver.com/iris15977/223508656550",
+    "publishedAt": "2024-07-10T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223508677337",
+    "source": "naver",
+    "title": "[정리]관계형 데이터베이스의 필요성",
+    "url": "https://blog.naver.com/iris15977/223508677337",
+    "publishedAt": "2024-07-10T15:00:00.000Z",
+    "thumbnail": null
+  },
+  {
+    "id": "naver:https://blog.naver.com/iris15977/223507405276",
+    "source": "naver",
+    "title": "[정리]HTML & CSS 기본 개념",
+    "url": "https://blog.naver.com/iris15977/223507405276",
+    "publishedAt": "2024-07-09T15:00:00.000Z",
     "thumbnail": null
   }
 ]

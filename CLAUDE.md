@@ -14,6 +14,7 @@
 - `npm run build` — 프로덕션 빌드. 작업을 끝냈다고 말하기 전에 반드시 실행해서 통과 확인
 - `npm run preview` — 빌드 결과 미리보기
 - `npm run fetch-feeds` — 외부 글 RSS 수집 (Node 22.18+가 .ts를 바로 실행, tsx 불필요)
+- `npm run backfill-feeds` — 외부 글 전체 목록 1회 백필 (RSS 범위 밖 옛날 글용, 비공식 API라 자동화에 넣지 않음)
 
 ## 구조
 ```
@@ -26,6 +27,8 @@ src/
   layouts/BaseLayout.astro
   pages/                   # index, posts/index, posts/[slug], about
 scripts/fetch-feeds.ts     # RSS 수집·병합
+scripts/backfill-feeds.ts  # 전체 글 1회 백필 (손으로 실행)
+scripts/lib/external-store.ts # 위 두 스크립트 공용 JSON 읽기·저장
 .github/workflows/         # fetch-feeds.yml
 ```
 
